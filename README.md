@@ -35,6 +35,14 @@ Creating flashcards manually is repetitive and time-consuming, especially for la
 
 ## Project Structure
 
+ai-flashcard-generator/
+├── backend/
+├── frontend/
+├── database/
+├── docs/
+├── README.md
+└── .gitignore
+
 ## Database Design
 
 **Relationships:** One user → many decks; one deck → many flashcards. Ownership is enforced at the API layer using `user_id` checks in middleware, not just at the UI level.
