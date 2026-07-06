@@ -75,6 +75,16 @@ ai-flashcard-generator/
 
 - **winston** — A flexible, structured logging library for recording application events, errors, and diagnostics to files/console with configurable log levels.
 
+- **sequelize** — ORM for PostgreSQL that lets models (User, Deck, Flashcard) be defined and queried in JavaScript instead of raw SQL, reducing boilerplate and protecting against SQL injection.
+
+- **uuid** — Generates unique identifiers, used for entities like decks and flashcards instead of relying solely on auto-incrementing integer IDs.
+
+- **compression** — Compresses HTTP response bodies (gzip), reducing payload size and improving API response times.
+
+- **cookie-parser** — Parses cookies attached to incoming requests; used if JWTs are stored in httpOnly cookies for improved security against XSS attacks.
+
+- **express-async-errors** — Automatically catches errors thrown inside `async` route handlers and forwards them to Express's error-handling middleware, removing the need for repetitive `try/catch` blocks.
+
 ### Development
 
 - **nodemon** — Automatically restarts the server on file changes, speeding up the development feedback loop.
@@ -87,6 +97,11 @@ ai-flashcard-generator/
 
 - **supertest** — Works alongside Jest to test HTTP endpoints directly (simulating requests to Express routes) without needing to spin up a real server.
 
+- **cross-env** — Sets environment variables in npm scripts consistently across different operating systems (Windows, macOS, Linux).
+
+- **husky** — Runs scripts automatically at git hook stages (e.g., before a commit), preventing broken or unlinted code from being committed.
+
+- **lint-staged** — Works with husky to run linting/formatting only on staged files, keeping pre-commit checks fast.
 
 ## Database Design
 
