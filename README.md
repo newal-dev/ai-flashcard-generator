@@ -43,6 +43,51 @@ ai-flashcard-generator/
 ├── README.md
 └── .gitignore
 
+## Dependencies Used
+
+### Production
+
+- **express** — Minimal, unopinionated web framework for handling routing, middleware, and HTTP requests/responses. It's the de facto standard for Node.js APIs, with a huge ecosystem and simple learning curve.
+
+- **cors** — Enables Cross-Origin Resource Sharing so the frontend (running on a different port/domain) can make requests to this API without being blocked by the browser's same-origin policy.
+
+- **helmet** — Sets a collection of secure HTTP headers (e.g., disabling `X-Powered-By`, enforcing content security policies) to protect against common web vulnerabilities like clickjacking and MIME-sniffing attacks.
+
+- **morgan** — HTTP request logger middleware. Useful for debugging and monitoring traffic during development and production.
+
+- **dotenv** — Loads environment variables from a `.env` file into `process.env`, keeping secrets (DB credentials, API keys) out of source code.
+
+- **pg** — PostgreSQL client for Node.js. Used to connect to and query the Postgres database.
+
+- **bcrypt** — Hashes and salts passwords before storing them, so plaintext passwords are never persisted, and verifies passwords securely on login.
+
+- **jsonwebtoken** — Creates and verifies JSON Web Tokens (JWTs) for stateless authentication, letting the server confirm a user's identity without maintaining server-side sessions.
+
+- **multer** — Middleware for handling `multipart/form-data`, primarily used for file uploads (e.g., accepting PDF uploads from users).
+
+- **pdf-parse** — Extracts text content from PDF files, allowing the application to read and process uploaded PDF documents programmatically.
+
+- **joi** — Schema-based validation library used to validate and sanitize incoming request data (e.g., ensuring required fields are present and correctly typed) before it reaches business logic.
+
+- **openai** — Official client for interacting with OpenAI's API, used to send prompts and receive AI-generated responses/completions.
+
+- **express-rate-limit** — Limits the number of requests a client can make in a given time window, protecting the API from brute-force attacks and abuse.
+
+- **winston** — A flexible, structured logging library for recording application events, errors, and diagnostics to files/console with configurable log levels.
+
+### Development
+
+- **nodemon** — Automatically restarts the server on file changes, speeding up the development feedback loop.
+
+- **eslint** — Statically analyzes code to catch bugs and enforce a consistent coding style across the project.
+
+- **prettier** — Automatically formats code to a consistent style, reducing formatting-related diffs and debates.
+
+- **jest** — Testing framework used to write and run unit and integration tests, ensuring code correctness.
+
+- **supertest** — Works alongside Jest to test HTTP endpoints directly (simulating requests to Express routes) without needing to spin up a real server.
+
+
 ## Database Design
 
 **Relationships:** One user → many decks; one deck → many flashcards. Ownership is enforced at the API layer using `user_id` checks in middleware, not just at the UI level.
@@ -62,4 +107,4 @@ See `database/schema.sql` for the full schema and `database/er_diagram.png` for 
 
 ## Author
 
-Newal E. Mohammed, https://github.com/newal-dev, reachable at newaelias71@gmail.com
+Newal E. Mohammed, https://github.com/newal-dev, reachable at newalelias71@gmail.com
