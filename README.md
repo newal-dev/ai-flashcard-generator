@@ -37,8 +37,15 @@ Creating flashcards manually is repetitive and time-consuming, especially for la
 
 ai-flashcard-generator/
 ├── backend/
+│   ├── server.js
+│   └── src/
+│       ├── app.js
+│       └── config/
+│           └── database.js
 ├── frontend/
 ├── database/
+│   ├── schema.sql
+│   └── seed.sql
 ├── docs/
 ├── README.md
 └── .gitignore
@@ -107,7 +114,7 @@ ai-flashcard-generator/
 
 **Relationships:** One user → many decks; one deck → many flashcards. Ownership is enforced at the API layer using `user_id` checks in middleware, not just at the UI level.
 
-See `database/schema.sql` for the full schema and `database/er_diagram.png` for the entity-relationship diagram.
+See `database/schema.sql` for the full schema and ![ER Diagram](database/er_diagram.png) for the entity-relationship diagram.
 
 ## Installation and Setup
 
